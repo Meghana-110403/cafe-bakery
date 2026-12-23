@@ -1,51 +1,65 @@
 # 🥐 Marrow & Wheat — Neighborhood Bakery
 
-A warm, editorial-style landing page for a neighborhood bakery and cafe. Built with plain HTML and CSS, featuring a sticky nav, animated hero, menu showcase, brand story, and visiting hours — all in a cozy espresso-and-cream palette.
+A warm landing page for a fictional neighborhood bakery and cafe, built with HTML, CSS and a few lines of JavaScript.
+
+**Live site:** https://meghana-110403.github.io/cafe-bakery/
 
 ## Features
 
-- **Sticky, blurred navigation bar** with smooth-scroll anchor links
-- **Animated hero section** with staggered fade-in text and a subtle rising "steam" animation
-- **Today's menu grid** – cards for six bakery items with pricing and status badges (e.g. "Sells out by noon", "New")
-- **Our Story section** – two-column layout with a stylized visual panel and brand narrative
-- **"How We Bake" process timeline** – a numbered 4-step list (Mix → Proof → Bake → Cool)
-- **Visit section** – hours of operation and a directions call-to-action, styled on a dark backdrop
-- **Fully responsive** – adapts the menu grid, process list, and nav for tablet and mobile screens
-- **Reduced-motion support** – animations are disabled for users with `prefers-reduced-motion` set
+- **Sticky navigation bar** with smooth-scroll links, and a menu button on tablets and phones
+- **Hero section** with a photo background and a staggered fade-in
+- **Menu grid** with six items, each with a photo, price and badge, plus an allergen note
+- **Our Story section** with a photo and the bakery's background
+- **"How We Bake"** in four steps: Mix, Proof, Bake, Cool
+- **Visit section** with opening hours, address, phone, email and a Google Maps directions link
+- **Responsive layout** for desktop, tablet and phone
+- **Accessibility** – readable text contrast, visible keyboard focus, image descriptions, and animations turned off for visitors who prefer reduced motion
 
 ## Tech Stack
 
-- HTML5 (semantic sectioned layout)
-- CSS3 — custom properties (CSS variables) for theming, CSS Grid & Flexbox, keyframe animations, media queries
-- [Google Fonts](https://fonts.google.com/): Lora (display serif), Work Sans (body), Caveat (script accents)
+- HTML5
+- CSS3: custom properties, Grid, Flexbox, keyframe animations, media queries
+- JavaScript, only for opening and closing the mobile menu
+- [Google Fonts](https://fonts.google.com/): Lora, Work Sans and Caveat
 
 ## Project Structure
 
 ```
-marrow-and-wheat/
-├── index.html    # Page markup: nav, hero, menu, story, process, visit, footer
-└── style.css     # Theming, layout, animations, and responsive styles
+cafe-bakery/
+├── index.html        # Page markup and the mobile menu script
+├── style.css         # Colors, layout, animations and responsive styles
+├── images/           # Photos
+│   └── CREDITS.txt   # Photo sources and licences
+└── README.md
 ```
 
 ## Getting Started
 
-No build step or dependencies required.
+There is no build step and nothing to install.
 
-1. Download `index.html` and `style.css` into the same folder.
-2. Open `index.html` directly in your browser.
+```bash
+git clone https://github.com/Meghana-110403/cafe-bakery.git
+```
 
-   Or serve it locally:
-
-   ```bash
-   npx serve .
-   ```
+Then open `index.html` in your browser.
 
 ## Customization
 
-- **Colors & fonts** – all defined as CSS custom properties at the top of `style.css` (`:root`), under names like `--espresso`, `--cream`, `--jam`, `--butter`, and `--font-display`/`--font-body`/`--font-script`.
-- **Menu items** – edit or duplicate `.menu-card` blocks inside the `#menu` section of `index.html`.
-- **Hours & address** – update the `.hours-grid` items in the `#visit` section and the footer text.
+- **Colors and fonts** – edit the custom properties in `:root` at the top of `style.css`.
+- **Menu items** – edit or copy a `.menu-card` block in the `#menu` section of `index.html`.
+- **Photos** – replace the files in `images/`, keeping the same names, and update the `alt` text.
+- **Hours and contact details** – edit the `#visit` section and the footer.
+
+## Photo Credits
+
+Photos are from Wikimedia Commons and have been cropped and resized. Three require credit:
+
+- [Rye loaf](https://commons.wikimedia.org/wiki/File:Sourdough_rye_with_walnuts.jpg) by Wu, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+- [Buns](https://commons.wikimedia.org/wiki/File:Cruffins.jpg) by AlphaLemur, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- [Financiers](https://commons.wikimedia.org/wiki/File:Financier_sur_une_grille_de_refroidissement_(19214843930).jpg) by Nicolas Buffler from Guilherand Granges, France, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)
+
+The rest are CC0. All sources are listed in [images/CREDITS.txt](images/CREDITS.txt).
 
 ## Notes
 
-- This is a static front-end page only — there's no backend, ordering system, or form handling wired up. The "Order ahead" and "Get directions" buttons/links are placeholders to be connected to real destinations.
+This is a practice project. The bakery, address, phone number and email are made up, so the directions link won't lead to a real place.

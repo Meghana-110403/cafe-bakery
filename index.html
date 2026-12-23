@@ -4,27 +4,39 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Marrow & Wheat — Neighborhood Bakery</title>
+<meta name="description" content="Marrow & Wheat is a neighborhood bakery and cafe at 214 Elm Street, Wheatbrook Falls, serving slow-fermented sourdough, pastries and espresso.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Marrow & Wheat — Neighborhood Bakery">
+<meta property="og:description" content="Slow-fermented sourdough, pastries and espresso from a small neighborhood bakery.">
+<meta property="og:url" content="https://meghana-110403.github.io/cafe-bakery/">
+<meta property="og:image" content="https://meghana-110403.github.io/cafe-bakery/images/hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%232b1c14'/%3E%3Ctext x='16' y='23' text-anchor='middle' font-family='Georgia,serif' font-size='20' font-weight='bold' fill='%23d99a2b'%3EM%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500&family=Work+Sans:wght@400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,600&family=Work+Sans:wght@400;500;600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
 </head>
 <body>
 
 <header>
   <nav>
-    <div class="logo">Marrow <em>&</em> Wheat</div>
-    <ul class="nav-links">
+    <a href="#top" class="logo">Marrow <em>&</em> Wheat</a>
+    <ul class="nav-links" id="nav-links">
       <li><a href="#menu">Menu</a></li>
       <li><a href="#story">Our Story</a></li>
       <li><a href="#process">How We Bake</a></li>
-      <li><a href="#visit">Visit</a></li>
+      <li class="nav-visit"><a href="#visit">Visit</a></li>
     </ul>
-    <a href="#visit" class="nav-cta">Order ahead</a>
+    <a href="#visit" class="nav-cta">Visit us</a>
+    <button class="nav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+      <span></span><span></span><span></span>
+    </button>
   </nav>
 </header>
 
+<main>
 <section class="hero">
-  <div class="eyebrow">Fresh from the oven, every morning</div>
+  <div class="eyebrow">Fresh from the oven, Tuesday to Sunday</div>
   <h1>Bread that's still <em>warm</em> when it reaches your table.</h1>
   <p>A small neighborhood bakery and cafe, slow-fermenting sourdough and pulling espresso shots since sunrise.</p>
   <div class="hero-cta">
@@ -41,30 +53,34 @@
     </div>
     <div class="menu-grid">
       <div class="menu-card">
+        <img src="images/country-sourdough.jpg" alt="Round sourdough loaf with a dark, scored crust" width="720" height="480" loading="lazy">
         <div class="menu-card-top">
           <h3>Country Sourdough</h3>
           <span class="price-tag">$9</span>
         </div>
-        <p>36-hour fermented, hand-shaped, baked in our stone-deck oven each morning.</p>
+        <p>18-hour fermented, hand-shaped, baked in our stone-deck oven each morning.</p>
         <span class="menu-badge">Sells out by noon</span>
       </div>
       <div class="menu-card">
+        <img src="images/brown-butter-croissant.jpg" alt="Croissants on a dark tray" width="720" height="480" loading="lazy">
         <div class="menu-card-top">
           <h3>Brown Butter Croissant</h3>
-          <span class="price-tag">$5.5</span>
+          <span class="price-tag">$5.50</span>
         </div>
         <p>Laminated over three days, finished with a brown butter glaze.</p>
         <span class="menu-badge">Baker's favorite</span>
       </div>
       <div class="menu-card">
+        <img src="images/house-cortado.jpg" alt="Cortado with latte art on a wooden board" width="720" height="480" loading="lazy">
         <div class="menu-card-top">
           <h3>House Cortado</h3>
-          <span class="price-tag">$4.5</span>
+          <span class="price-tag">$4.50</span>
         </div>
         <p>Double espresso, steamed milk, poured 1:1 — our most-ordered cup.</p>
         <span class="menu-badge">Regulars' pick</span>
       </div>
       <div class="menu-card">
+        <img src="images/rye-fig-loaf.jpg" alt="Dark rye loaf studded with walnuts" width="720" height="480" loading="lazy">
         <div class="menu-card-top">
           <h3>Rye & Fig Loaf</h3>
           <span class="price-tag">$10</span>
@@ -73,6 +89,7 @@
         <span class="menu-badge">Weekends only</span>
       </div>
       <div class="menu-card">
+        <img src="images/morning-bun.jpg" alt="Twisted croissant-dough buns dusted with sugar" width="720" height="480" loading="lazy">
         <div class="menu-card-top">
           <h3>Morning Bun</h3>
           <span class="price-tag">$6</span>
@@ -81,22 +98,27 @@
         <span class="menu-badge">New</span>
       </div>
       <div class="menu-card">
+        <img src="images/almond-financier.jpg" alt="Golden financiers on a cooling rack" width="720" height="480" loading="lazy">
         <div class="menu-card-top">
           <h3>Almond Financier</h3>
           <span class="price-tag">$4</span>
         </div>
         <p>Brown butter cake with sliced almonds, small enough to feel like a treat.</p>
-        <span class="menu-badge">Gluten-free flour</span>
+        <span class="menu-badge">Contains almonds</span>
       </div>
     </div>
+    <p class="allergen-note">Our kitchen handles wheat, nuts, milk and eggs. Please ask us about allergens.</p>
   </div>
 </section>
 
 <section id="story" class="story">
   <div class="wrap story-grid">
-    <div class="story-visual"></div>
+    <div class="story-visual">
+      <img src="images/story.jpg" alt="Hands working wet bread dough" width="800" height="1000" loading="lazy">
+    </div>
     <div class="story-copy">
-      <p>Marrow & Wheat started as a single sourdough starter on a windowsill in 2011.</p>
+      <h2>It started on a windowsill</h2>
+      <p>Marrow & Wheat began in 2011 with a single jar of sourdough starter.</p>
       <p>Today the same starter — now over a decade old — leavens every loaf we bake. We mill a portion of our own flour, source espresso from a roaster three blocks away, and keep the menu small enough that everything on it is something we'd bake for our own table.</p>
       <p>No two loaves come out quite the same, and that's the part we like best.</p>
     </div>
@@ -112,22 +134,22 @@
     <ol class="process-list">
       <li>
         <span class="num">1.</span>
-        <h4>Mix</h4>
-        <p>Flour, water, salt, and our decade-old starter, mixed each evening.</p>
+        <h3>Mix</h3>
+        <p>Flour, water, salt, and our decade-old starter, mixed the morning before.</p>
       </li>
       <li>
         <span class="num">2.</span>
-        <h4>Proof</h4>
+        <h3>Proof</h3>
         <p>A slow, 18-hour cold ferment develops the flavor and the crumb.</p>
       </li>
       <li>
         <span class="num">3.</span>
-        <h4>Bake</h4>
+        <h3>Bake</h3>
         <p>Loaded into the stone-deck oven before sunrise, steam-baked to a dark crust.</p>
       </li>
       <li>
         <span class="num">4.</span>
-        <h4>Cool</h4>
+        <h3>Cool</h3>
         <p>Rested on the rack until the crumb sets, then straight into the case.</p>
       </li>
     </ol>
@@ -140,24 +162,56 @@
     <div class="hours-grid">
       <div class="hours-item">
         <div class="day">Tue – Fri</div>
-        <div class="time">7:00 – 15:00</div>
+        <div class="time">7am – 3pm</div>
       </div>
       <div class="hours-item">
         <div class="day">Sat – Sun</div>
-        <div class="time">8:00 – 14:00</div>
+        <div class="time">8am – 2pm</div>
       </div>
       <div class="hours-item">
         <div class="day">Monday</div>
         <div class="time">Closed</div>
       </div>
     </div>
-    <a href="#" class="btn btn-primary">Get directions</a>
+    <p class="visit-address">214 Elm Street, Wheatbrook Falls</p>
+    <!-- TODO: replace the placeholder phone number and email (link and text) -->
+    <p class="contact">
+      <a href="tel:+15555550100">(555) 555-0100</a>
+      <a href="mailto:hello@example.com">hello@example.com</a>
+    </p>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=214+Elm+Street,+Wheatbrook+Falls" class="btn btn-primary">Get directions</a>
   </div>
 </section>
+</main>
 
 <footer>
-  Marrow & Wheat Bakery · 214 Elm Street · Baked daily since 2011
+  Marrow & Wheat Bakery · 214 Elm Street, Wheatbrook Falls · Baking since 2011
+  <p class="photo-credits">
+    Photos (cropped):
+    <a href="https://commons.wikimedia.org/wiki/File:Sourdough_rye_with_walnuts.jpg">rye loaf</a> by Wu, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>;
+    <a href="https://commons.wikimedia.org/wiki/File:Cruffins.jpg">buns</a> by AlphaLemur, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>;
+    <a href="https://commons.wikimedia.org/wiki/File:Financier_sur_une_grille_de_refroidissement_(19214843930).jpg">financiers</a> by Nicolas Buffler from Guilherand Granges, France, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>
+  </p>
 </footer>
+
+<script>
+  const toggle = document.querySelector('.nav-toggle');
+  const links = document.querySelector('.nav-links');
+
+  function setMenu(open) {
+    links.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open);
+  }
+
+  toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+  links.addEventListener('click', (e) => { if (e.target.closest('a')) setMenu(false); });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && links.classList.contains('open')) {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+</script>
 
 </body>
 </html>

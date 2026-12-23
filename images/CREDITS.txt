@@ -1,0 +1,14 @@
+Placeholder photos from Wikimedia Commons.
+Cropped and resized. Replace with real photos of the bakery, keeping the same file names.
+
+CC0 (no credit required):
+hero.jpg                    https://commons.wikimedia.org/wiki/File:Loaves_of_Bread_(Unsplash).jpg
+story.jpg                   https://commons.wikimedia.org/wiki/File:Making_Bread_(Unsplash).jpg
+country-sourdough.jpg       https://commons.wikimedia.org/wiki/File:Loaf_of_sourdough_bread_cooling.jpg
+brown-butter-croissant.jpg  https://commons.wikimedia.org/wiki/File:Alisa_Anton_2016-03-12_(Unsplash).jpg
+house-cortado.jpg           https://commons.wikimedia.org/wiki/File:Cortado_-_LOAM_2023-08-22.jpg
+
+CC BY (credit required - keep the footer credit while these are in use):
+rye-fig-loaf.jpg      Wu, CC BY 2.0           https://commons.wikimedia.org/wiki/File:Sourdough_rye_with_walnuts.jpg
+morning-bun.jpg       AlphaLemur, CC BY 4.0   https://commons.wikimedia.org/wiki/File:Cruffins.jpg
+almond-financier.jpg  Nicolas Buffler from Guilherand Granges, France, CC BY 2.0   https://commons.wikimedia.org/wiki/File:Financier_sur_une_grille_de_refroidissement_(19214843930).jpg
